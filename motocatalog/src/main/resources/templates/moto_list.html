@@ -29,8 +29,8 @@
 
 <body>
     <!-- As a heading -->
-    <nav class="navbar navbar-dark bg-dark mb-3" <div class="container-fluid">
-        </div class="container-fluid">
+    <nav class="navbar navbar-dark bg-dark mb-3">
+        <div class="container-fluid">
         <span class="navbar-brand mb-0 h1">バイク管理</span>
         </div>
     </nav>
@@ -40,10 +40,10 @@
                 <div class="mb-3">
                     <label for="brand" class="form-label">バイクメーカー</label>
                     <select class="form-select" id="brand" aria-label="Default select example">
-                        <option selected>Honda</option>
-                        <option value="1">Kawasaki</option>
-                        <option value="2">Yamaha</option>
-                        <option value="3">Suzuki</option>
+                        <option value="01">Honda</option>
+                        <option value="02">Kawasaki</option>
+                        <option value="03">Yamaha</option>
+                        <option value="04">Suzuki</option>
                     </select>
                 </div>
             </div>
@@ -75,13 +75,13 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <th scope="row">1</th>
-                            <td>Kawasaki</td>
-                            <td>Z900RS</td>
-                            <td>冷水４気管</td>
-                            <td>1500000</td>
-                            <td>カッコいい</td>
+                        <tr th:each="moto : ${motos}">
+                            <th scope="row" th:text="${moto.motoNo}"></th>
+                            <td th:text="${moto.brand.brandName}"></td>
+                            <td th:text="${moto.motoName}"></td>
+                            <td th:text="${moto.cooling + moto.cylinder}"></td>
+                            <td th:text="${moto.price}"></td>
+                            <td th:text="${moto.comment}"></td>
                         </tr>
                     </tbody>
                 </table>

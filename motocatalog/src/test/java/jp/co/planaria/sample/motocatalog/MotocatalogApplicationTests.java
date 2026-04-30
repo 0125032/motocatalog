@@ -1,10 +1,10 @@
-package jp.co.planaria.salmp.notocatalog;
+package jp.co.planaria.sample.motocatalog;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class NotocatalogApplicationTests {
+class MotocatalogApplicationTests {
 
 	@Test
 	void contextLoads() {
